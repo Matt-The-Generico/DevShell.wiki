@@ -6,8 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <body>
   <h1>📚 DevShell - Wiki de Comandos PARTE 2</h1>
-  <p>Esta wiki documenta todos os comandos disponíveis no DevShell, um shell interativo com ferramentas úteis para desenvolvedores, sysadmins e usuários avançados.</p>
-
   <section>
     <h2>📁 Comandos de Arquivos e Sistema</h2>
     <h3><code>ls</code></h3>
