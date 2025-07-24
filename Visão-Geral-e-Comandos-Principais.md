@@ -11,7 +11,7 @@
 </li>
 </ol>
 <pre><code class="language-bash">git clone https://github.com/Matt-The-Generico/DevShell.git
-cd DevShell
+cd C:\caminho\até\pasta-do\DevShell
 pip install requests
 </code></pre>
 <ol start="2">
