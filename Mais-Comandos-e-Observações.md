@@ -85,7 +85,7 @@ Mensagem do commit: ajuste de layout no login</code></pre>
 <pre><code>devshell&gt; headers https://openai.com</code></pre>
 
 <h3><code>speedtest</code></h3>
-<p>Faz teste de download e upload da sua rede WiFi</p>
+<p>Faz teste de download e upload da sua rede WiFi.</p>
 <pre><code>devshell&gt; speedtest</code></pre>
 
   </section>
