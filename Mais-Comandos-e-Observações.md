@@ -49,8 +49,8 @@
 <pre><code>devshell&gt; gitbranch</code></pre>
 
 <h3><code>gitlog</code></h3>
-<p>Exibe os últimos 5 commits.</p>
-<pre><code>devshell&gt; gitlog</code></pre>
+<p>Exibe os últimos N commits.</p>
+<pre><code>devshell&gt; gitlog 10</code></pre>
 
 <h3><code>gitreset</code></h3>
 <p>Restaura o repositório ao último commit (hard reset). <strong>Requer confirmação.</strong></p>
